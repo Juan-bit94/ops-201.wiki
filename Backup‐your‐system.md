@@ -6,6 +6,6 @@
 ## How do you start a System Restore from the command prompt?
 - From the command prompt type the following command “rstrui.exe” and then press enter.
 The system restore wizard will open immediately, just follow the instructions on the screen to complete the restore process. 
-What options are available if System Restore did not fix the problem?
-You can repeat the system restore steps, and choose an older restore point.
-You can continue troubleshooting the problem.
+## What options are available if System Restore did not fix the problem?
+-You can repeat the system restore steps, and choose an older restore point.
+-You can continue troubleshooting the problem.
