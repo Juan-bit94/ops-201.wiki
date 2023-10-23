@@ -1,5 +1,5 @@
 # Why does this topic matter?
-- This topic matters because the troubleshooting process can be used not only in help desk jobs, but it can be applied to any profession in the IT and cybersecurity industry. This topic will introduce to use the importance of defining an issue, gathering information, analyze information, eliminate potential causes, propose a hypothesis, testing the hypothesis, and solving the issue and documenting the soultion. 
+- This topic matters because the troubleshooting process can be used not only in help desk jobs, but it can be applied to any profession in the IT and cybersecurity industry. This topic will introduce to use the importance of defining an issue, gathering information, analyze information, eliminate potential causes, propose a hypothesis, testing the hypothesis, and solving the issue and documenting the solution. 
 ## What should you do if multiple issues are happening simultaneously during troubleshooting?
 - If multiple issues are happening simultaneously, you would break those issues up into individual problems and then go through the same troubleshooting process with each one of them individually. 
 ## What should be done once a successful solution has been identified during the troubleshooting process?
