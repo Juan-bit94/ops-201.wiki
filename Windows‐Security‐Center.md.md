@@ -1,0 +1,18 @@
+# Why does this matter?
+- It is important to know about Windows Defender Security Center because as IT and cybersecurity professionals this feature offers a lot of valuable information. This feature in Windows offers a good amount of functionality such as firewall configuration to inform users of the health of the machine. It is a good feature to be aware of incase in the day to day of an individual's job they need to look up information about the PC in an informative and centralized manner. 
+## What are the five main sections included in the Windows Defender Security Center, and what functionalities do they offer?
+- Virus and threat protection: helps with launching 3rd party antivirus protection apps directly from the screen and shows the results of all scans.  
+- Device performance and health: Provides details that reveal valuable information that might hint something is going wrong. 
+- Firewall and network protection: Manages Windows firewall settings and provides information about the local networks. 
+- App and browser control: Enables adjustments in settings of SmartScreen for apps and browsers thereby keeping user informed about online warnings. 
+- Family options: Helps users view the health and safety of family’s devices from a centralized location. It allows for the configuration options for parental controls and options for habits. Can manage kids online activity and manage controls for limiting access to purchasing games and apps online. 
+## What information does the “Device performance & health” section provide, and how can you access it?
+- The Device performance & health section provides a wealth of information such as battery life and storage capacity. It informs users of the latest windows updates,driver updates, and offers the option to restore or refresh Windows.
+## How does the Windows Defender Security Center notify you of issues that require your attention?
+- Windows Defender Security Center notifies user of issues with  a yellow exclamation mark icon overlay on the shield icon. 
+## What features are managed under the “Firewall & network protection” section in the Windows Defender Security Center?
+- The Firewall and network protection section manages the Windows firewall and network troubleshooting feature. 
+## How does the concept of “security” in Windows Defender Security Center relate to your own experiences in keeping your personal belongings safe? Share some strategies you use to protect your belongings and how they might parallel the security measures used in the digital world.
+- The concept of security in Windows Defender Security Center very much relates to experiences I’ve had in keeping my personal belongings safe. One important concept is the Controlled Folder Access, this protects my data against ransomware attacks. In this day and age I keep a lot of important information in my personal computer, if someone gets access to that information and locks me out then I would be in crisis mode. Its even worse that there is not guaranteeing that paying the ransom will grant me access to the encrypted data. A strategy I use to protect my data is that I have a backup strategy for that particular type of information, so if a ransomware attack happens, I can mitigate the issue by restoring back to the backup point and I’ll also be using the Controlled Folder Access feature.
+## Things I want to know more about.
+- I would like to know if each of the main sections have advanced modification options, such as for Firewall and network protection. I am curious if that feature allows users to setup certain network configurations to an DHCP, DNS, or SSH protocol. 
